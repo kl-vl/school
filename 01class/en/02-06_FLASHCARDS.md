@@ -1,4 +1,4 @@
-# Флэш-карточки букв - Группа 6: согласные диграфы ch, sh, th 
+# Флэш-карточки букв - Группа 6: согласные диграфы ch, sh, th
 
 <style>
   .card { width: 50%; border: 3px solid #333; border-radius: 10px; padding: 20px; text-align: center; }

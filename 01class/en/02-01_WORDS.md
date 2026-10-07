@@ -5,28 +5,38 @@
   .cons   { color: #5484ed; font-weight: bold; }
 </style>
 
-  <span class="vowels">Гласные: a, e, i</span>
-  <span class="cons">Согласные: c, d, h, k, m, n, p, r, s, t</span>
+<span class="vowels">Гласные: a, e, i</span>
+
+<span class="cons">Согласные: c, d, h, k, m, n, p, r, s, t</span>
 
 ## Семейство `[æ]`
 
-cat     sat     pat     tap     hat     mat     rat
-can     pan     tan     man     ran
-cap     map     nap     sap     rap
-sad     mad     had     dad     pad
-snap     span     spat
-ramp     damp     hamp
+cat &nbsp; sat &nbsp; pat &nbsp; tap &nbsp; hat &nbsp; mat &nbsp; rat  
+
+can &nbsp; pan &nbsp; tan &nbsp; man &nbsp; ran  
+
+cap &nbsp; map &nbsp; nap &nbsp; sap &nbsp; rap  
+
+sad &nbsp; mad &nbsp; had &nbsp; dad &nbsp; pad  
+
+snap    span    spat    ramp    damp
 
 ## Семейство `[e]`
 
-hen     men     pen     den     ten
-red     met     pet     net     set
-send     mend     tend     rend
+hen &nbsp; men &nbsp; pen &nbsp; den &nbsp; ten  
 
-Семейство `[ɪ]`
+red &nbsp; met &nbsp; pet &nbsp; net &nbsp; set  
 
-pin     tin     sin     din
-sip     nip     dip     rip     tip
-sit     hit     pit     kit
-him     dim     rim
+send    mend    tend    rend
+
+## Семейство `[ɪ]`
+
+pin &nbsp; tin &nbsp; sin &nbsp; din  
+
+sip &nbsp; nip &nbsp; dip &nbsp; rip &nbsp; tip  
+
+sit &nbsp; hit &nbsp; pit &nbsp; kit  
+
+him &nbsp; dim &nbsp; rim  
+
 spin

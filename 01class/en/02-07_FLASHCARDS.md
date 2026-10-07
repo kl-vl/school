@@ -1,4 +1,4 @@
-# Флэш-карточки букв - Группа 7: особых буквосочетаний
+# Флэш-карточки букв - Группа 7: особых буквосочетаний qu, ou/ow, oi/oy, oo, or, ar, er/ir/ur, ng
 
 <style>
   .card { width: 50%; border: 3px solid #333; border-radius: 10px; padding: 20px; text-align: center; }
